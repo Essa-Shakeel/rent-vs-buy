@@ -1,0 +1,14 @@
+{
+  "name": "rent-vs-buy",
+  "version": "1.0.0",
+  "description": "A year-by-year net worth race between owning and renting-and-investing.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Essa Shakeel (https://www.essashakeel.com)",
+  "homepage": "https://essa-shakeel.github.io/rent-vs-buy/",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  }
+}

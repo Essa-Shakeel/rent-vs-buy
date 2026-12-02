@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Year-by-year net worth for an owner and a renter who invests the difference",
+    "Canadian semi-annual compounding on the mortgage payment",
+    "Property tax, upkeep, insurance, closing and selling costs all included",
+    "Crossover year: the first year owning stays ahead through the horizon",
+    "Yearly table and chart, runs in your browser with nothing sent anywhere"
+  ],
+  "how": "Owner net worth is `price x (1 + appreciation)^year x (1 - selling cost) - mortgage balance`, plus anything the owner invests. Renter net worth is the down payment and closing costs invested, plus each year's gap between owner costs and rent, grown at the investment return. The cheaper side invests the gap.",
+  "topics": ["rent-vs-buy", "housing", "net-worth", "personal-finance"]
+}
